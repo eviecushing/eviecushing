@@ -1,5 +1,7 @@
 ## About Me
+MSci Physics with Astrophysics, University of Bristol · Python, data and planetary atmospheres
 
+Website: https://eviecushing.github.io
 
 - I’ve completed a research internship on ice giant atmospheric dynamics.
 - Currently researching type 1a supernovae.  
